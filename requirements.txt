@@ -1,0 +1,2 @@
+# Python standard libraries only
+# Tkinter and SQLite are included with Python
