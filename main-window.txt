@@ -1,0 +1,29 @@
+LOW-FIDELITY WIREFRAME — MAIN WINDOW
+
++------------------------------------------------------------------+
+| TaskFlow                                  [+ Add new task]        |
+| Your tasks, organized and under control.                          |
+|                                                                  |
+| +----------------+ +----------------+ +----------------+         |
+| | TOTAL TASKS    | | ACTIVE         | | COMPLETED      |         |
+| |       12       | |       8        | |       4        |         |
+| +----------------+ +----------------+ +----------------+         |
+|                                                                  |
+| My tasks   [ Search................ ] Status[v] Priority[v]      |
+|                                                                  |
+| TASK                          PRIORITY    DEADLINE      STATUS   |
+| Finish assignment             High        2026-12-10    Active   |
+| Buy groceries                 Low         —             Active   |
+| Submit report                 Medium      2026-12-08    Done     |
+|                                                                  |
+| [Edit] [Delete] [Mark complete] [Reopen task]       [Export CSV] |
++------------------------------------------------------------------+
+
+Navigation map:
+Main window
+  ├── Add new task → Task form dialog → Save/Cancel → Main window
+  ├── Select task → Edit → Task form dialog → Save/Cancel → Main
+  ├── Select task → Delete → Confirmation dialog → Main
+  ├── Select task → Mark complete / Reopen → Main
+  ├── Search / Status / Priority filters → Filtered main list
+  └── Export CSV → Save-file dialog → CSV file
